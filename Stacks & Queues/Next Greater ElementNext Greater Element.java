@@ -12,7 +12,7 @@ class Solution {
         //lets traverse from right and maintain the largest element in the stack
         //such that the elements in the left can have them
         for(int i=arr.length-1;i>=0;i--){
-            while(!mstk.isEmpty() && arr[i]>=mstk.peek()){
+            while(!mstk.isEmpty() && arr[i]>=mstk.peek()){ //here the = matters
                 mstk.pop();
             }
             if(mstk.isEmpty()){
