@@ -1,3 +1,4 @@
+//https://www.geeksforgeeks.org/dsa/greedy-algorithm-egyptian-fraction/
 //if your interviewer is an egyptian then he will ask this question
 // Java program to print a fraction
 // in Egyptian Form using Greedy
