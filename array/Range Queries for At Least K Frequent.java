@@ -1,5 +1,6 @@
 // https://www.geeksforgeeks.org/problems/interesting-queries4742/1
 //i have no words for this question ,gambare!
+//Mo's Algorithm
 import java.util.*;
 class Query {
     int l;
