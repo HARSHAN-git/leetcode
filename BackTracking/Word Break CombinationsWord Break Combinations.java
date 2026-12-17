@@ -49,7 +49,7 @@ class Solution {
         if(memo[ind]!=null){
             return memo[ind]; //this returns the answer for that index,previously calculated
         }
-        //this guy acts as the answer fo the curr ind
+        //this guy acts as the answer for the curr ind
         ArrayList<String> res = new ArrayList<>();
         for(int i=ind;i<s.length();i++){
             //we need to pick a word from the index left
